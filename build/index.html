@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>HW 22.1</title>
+<script defer src="bundled044a92ec4e3525da720.js"></script></head>
+<body>
+    <h1>Homework: 22.1</h1>
+    <p>
+    <pre>
+    <h2>Білд через Webpack</h2>
+    На основі одного з попередніх завдань зробити білд через Webpack. Що має робити білд:
+
+    - Оптимізація, конкатинація, мініфікація JS
+    - Компіляція SCSS в CSS. Мініфікація CSS
+    - Вотчер
+    За бажанням:
+
+    Dev-server
+    image-minimizer-webpack-plugin
+
+    ---------------------------------------------------------------------
+    Зроблено на основі цього д/з:
+    FE-Pro-hw19.1: Віджет погоди
+    За допомогою запиту вивести виджет погоди. Ресурс API https://openweathermap.org/current
+
+    Також потрібно додати кнопку оновлення данних.
+    </pre>
+    </p>
+    <hr>
+    <p>Обери місто, в якому ти хочеш подивитися погоду: 
+        <select name="cities-list" id="cities-list">
+            <option value="Kyiv">Київ</option>
+            <option value="Lviv">Львів</option>
+            <option value="Odesa">Одеса</option>
+            <option value="Kharkiv">Харків</option>
+        </select>
+    </p>
+    <div class="weather-block">
+        <div class="weather-widget">
+        </div>
+        <div class="weather-text-info">
+
+        </div>        
+    </div>
+    <button class="weather-refresh-btn">оновити</button>
+    
+</body>
+</html>
