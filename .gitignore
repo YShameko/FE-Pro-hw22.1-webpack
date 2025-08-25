@@ -1,0 +1,5 @@
+*.log
+*.zip
+*.mp4
+node_modules
+env-vars.js
