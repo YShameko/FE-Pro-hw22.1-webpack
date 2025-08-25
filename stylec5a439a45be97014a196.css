@@ -1,3 +1,0 @@
-/*!*********************************************************************************************************!*\
-  !*** css ./node_modules/css-loader/dist/cjs.js!./node_modules/sass-loader/dist/cjs.js!./src/style.scss ***!
-  \*********************************************************************************************************/body{margin:0 auto;max-width:1400px}p{font-size:20px;margin:9px 0}pre{font-size:large}h1,pre{margin:6px 0}h1{font-size:24px}h2{font-family:Arial,Helvetica,sans-serif;font-size:18px;margin:6px 0}.weather-block{background-color:beige;display:inline-flex}.weather-text-info,.weather-widget{padding:4px 24px 12px}.weather-text-info p{font-size:15px;line-height:1.5;margin:0}.weather-refresh-btn{cursor:pointer;display:block;margin:16px 60px}
